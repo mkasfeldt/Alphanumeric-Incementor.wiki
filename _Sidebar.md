@@ -1,3 +1,4 @@
-item1
-item2
-item3
+welcome to custom sidebar
+
+-[[home]]
+-[[about]
