@@ -1,4 +1,4 @@
 welcome to custom sidebar
 
--[[home]]
--[[about]
+*[[home]]
+*[[about]
